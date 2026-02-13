@@ -1,0 +1,8 @@
+# This project uses only Python built-in libraries
+# No external dependencies required for the basic prototype
+#
+# Required Python version: 3.6+
+# Built-in modules used:
+# - imaplib (IMAP client)
+# - email (email parsing)
+# - ssl (secure connections)

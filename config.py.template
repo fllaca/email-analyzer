@@ -1,0 +1,39 @@
+# Email Analysis Configuration Template
+# Copy this file to config.py and fill in your credentials
+# WARNING: config.py is in .gitignore - never commit it!
+
+# === Gmail Configuration (Recommended) ===
+# To use Gmail:
+# 1. Enable 2-Step Verification in your Google Account
+# 2. Go to: https://myaccount.google.com/apppasswords
+# 3. Generate an app password for "Mail"
+# 4. Use that password below (not your regular Gmail password)
+
+EMAIL = "your.email@gmail.com"
+PASSWORD = "your-app-password-here"
+
+# Gmail IMAP settings (default)
+IMAP_SERVER = "imap.gmail.com"
+IMAP_PORT = 993
+
+# === Generic IMAP Configuration ===
+# For other email providers, update these settings:
+#
+# Outlook/Hotmail:
+#   IMAP_SERVER = "outlook.office365.com"
+#   IMAP_PORT = 993
+#
+# Yahoo:
+#   IMAP_SERVER = "imap.mail.yahoo.com"
+#   IMAP_PORT = 993
+#
+# Custom server:
+#   IMAP_SERVER = "imap.yourprovider.com"
+#   IMAP_PORT = 993
+
+# === Analysis Options ===
+# Folder to analyze (usually "INBOX")
+FOLDER = "INBOX"
+
+# Display options
+SHOW_TOP_N = None  # Set to number to limit display (e.g., 20), or None to show all
